@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.SpendWise" parent="@style/SpendWiseBaseTheme">
+        <item name="android:navigationBarColor">@color/sw_white</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

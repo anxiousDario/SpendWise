@@ -1,0 +1,13 @@
+<resources>
+    <color name="sw_background">#F7F8FC</color>
+    <color name="sw_navy">#17243A</color>
+    <color name="sw_blue">#315CE8</color>
+    <color name="sw_green">#159B70</color>
+    <color name="sw_coral">#E56B72</color>
+    <color name="sw_muted">#718096</color>
+    <color name="sw_border">#E6EAF1</color>
+    <color name="sw_blue_tint">#EEF2FF</color>
+    <color name="sw_green_tint">#EAF7F1</color>
+    <color name="sw_coral_tint">#FDF0F1</color>
+    <color name="sw_white">#FFFFFF</color>
+</resources>

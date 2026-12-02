@@ -1,0 +1,67 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/sw_bottom_nav_height"
+    android:orientation="horizontal"
+    android:gravity="center"
+    android:background="@color/sw_white"
+    android:elevation="10dp"
+    android:paddingStart="8dp"
+    android:paddingEnd="8dp">
+
+    <LinearLayout
+        android:id="@+id/navHome"
+        style="@style/SWNavigationItem"
+        android:contentDescription="Home">
+        <ImageView
+            android:id="@+id/navHomeIcon"
+            style="@style/SWNavigationIcon"
+            android:src="@drawable/ic_home"
+            android:contentDescription="@null" />
+        <TextView
+            android:id="@+id/navHomeLabel"
+            style="@style/SWNavigationLabel"
+            android:text="Home" />
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/navTransactions"
+        style="@style/SWNavigationItem"
+        android:contentDescription="Transactions">
+        <ImageView
+            android:id="@+id/navTransactionsIcon"
+            style="@style/SWNavigationIcon"
+            android:src="@drawable/ic_receipt"
+            android:contentDescription="@null" />
+        <TextView
+            android:id="@+id/navTransactionsLabel"
+            style="@style/SWNavigationLabel"
+            android:text="Activity" />
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/navBudget"
+        style="@style/SWNavigationItem"
+        android:contentDescription="Budget">
+        <ImageView
+            android:id="@+id/navBudgetIcon"
+            style="@style/SWNavigationIcon"
+            android:src="@drawable/ic_wallet"
+            android:contentDescription="@null" />
+        <TextView
+            android:id="@+id/navBudgetLabel"
+            style="@style/SWNavigationLabel"
+            android:text="Budget" />
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/navProfile"
+        style="@style/SWNavigationItem"
+        android:contentDescription="Profile">
+        <ImageView
+            android:id="@+id/navProfileIcon"
+            style="@style/SWNavigationIcon"
+            android:src="@drawable/ic_profile"
+            android:contentDescription="@null" />
+        <TextView
+            android:id="@+id/navProfileLabel"
+            style="@style/SWNavigationLabel"
+            android:text="Profile" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,37 @@
+<resources>
+    <style name="SpendWiseBaseTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/sw_blue</item>
+        <item name="colorPrimaryVariant">@color/sw_navy</item>
+        <item name="colorSecondary">@color/sw_green</item>
+        <item name="colorSurface">@color/sw_white</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">@color/sw_background</item>
+        <item name="android:navigationBarColor">@color/sw_navy</item>
+        <item name="android:windowBackground">@color/sw_background</item>
+        <item name="android:colorAccent">@color/sw_blue</item>
+    </style>
+    <style name="Theme.SpendWise" parent="@style/SpendWiseBaseTheme" />
+    <style name="SWNavigationItem">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:gravity">center</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+    </style>
+    <style name="SWNavigationIcon">
+        <item name="android:layout_width">22dp</item>
+        <item name="android:layout_height">22dp</item>
+        <item name="android:tint">@color/sw_muted</item>
+    </style>
+    <style name="SWNavigationLabel">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">4dp</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">@color/sw_muted</item>
+    </style>
+</resources>

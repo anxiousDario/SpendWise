@@ -1,0 +1,6 @@
+<resources>
+    <dimen name="sw_page_padding">22dp</dimen>
+    <dimen name="sw_card_radius">22dp</dimen>
+    <dimen name="sw_control_height">56dp</dimen>
+    <dimen name="sw_bottom_nav_height">72dp</dimen>
+</resources>
